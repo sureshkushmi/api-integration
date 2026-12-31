@@ -1,0 +1,15 @@
+
+# Composer dependencies
+/vendor/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# PHPUnit cache
+.phpunit.cache/
+
+# IDE files
+.vscode/
+.idea/
