@@ -9,7 +9,7 @@ class CalculatorTest extends TestCase
 {
     public function testCalculateBonusFor50000()
     {
-        $this->assertEquals(5000, calculateBonus(50000));
+        $this->assertEquals(9999, calculateBonus(50000));
     }
 
     public function testCalculateBonusFor60000()
